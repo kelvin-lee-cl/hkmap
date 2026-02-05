@@ -1,0 +1,16 @@
+{
+    "venvPath": "/Library/Frameworks/Python.framework/Versions/3.12",
+    "venv": "lib/python3.12/site-packages",
+    "pythonVersion": "3.12",
+    "pythonPlatform": "Darwin",
+    "executionEnvironments": [
+        {
+            "root": ".",
+            "pythonVersion": "3.12",
+            "pythonPlatform": "Darwin",
+            "extraPaths": [
+                "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages"
+            ]
+        }
+    ]
+}
